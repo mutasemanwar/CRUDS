@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUDS خام</title>
+</head>
+<body>
+  
+    <div class="crud">
+      <div class="head">
+        <h2>CRUDS</h2>
+        <p>PRODUCT MANAGEMENT SYSTEM نظام ادارة المنتجات</p>
+        <button id="logout">تسجيل الخروج</button>
+    </div>
+    <div class="inputs">
+<input placeholder="title" type="text" id="title">
+<div class="price">
+    <input  onkeyup="getTotal()"  type="number" id="price" placeholder="price"> 
+    <input  onkeyup="getTotal()"  type="number" id="taxes" placeholder="taxes">
+    <input  onkeyup="getTotal()"  type="number" id="ads" placeholder="ads">
+    <input  onkeyup="getTotal()"  type="number" id="discount" placeholder="discount">
+    <small  id="total">32132</small>
+</div>
+<input placeholder="count" type="numper" id="count">
+<input placeholder="category" type="text" id="category">
+<button id="submit">Create</button>
+    </div>
+    <div class="outputs">
+       <div class="searchBlock">
+        <input onkeyup="searchData(this.value)" type="text" id="search" placeholder="search">
+        <div class="btnSearch">
+            <button onclick=" getSearchMood(this.id)" id="searchTitle">Search By Title</button>
+            <button onclick=" getSearchMood(this.id)" id="searchCategory">Search By Category</button>
+        </div>
+       </div>
+       <div id="deleteAll">
+       </div>
+       <table>
+        <tr>
+            <th>id</th>
+            <th>title العنوان</th>
+            <th>price السعر</th>
+            <th>taxes الضرائب</th>
+            <th>ads الاعلانات</th>
+            <th>discount التخفيض</th>
+            <th>total المجموع</th>
+            <th>category فئه</th>
+            <th>update تعديل</th>
+            <th>delete حذف</th>
+        </tr>
+        <tbody id="tbody">
+        </tbody>
+       </table>
+    </div>
+    <script src="js/main.js"></script>
+    <script> src="js/login.js"</script>
+    <link rel="stylesheet" href="css/style.css">
+</body>
+</html>
